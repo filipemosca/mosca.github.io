@@ -1,12 +1,12 @@
 ---
-title: Blog do Mosca
+title: Portal do Mosca
 layout: index
 published: true
 ---
 
 <img src="/mosca-me.png" alt="" style="width: 200px; max-width: 30%; float: right; padding: 10px;">
 
-<h1 class="slogan">Blog do Mosca</h1>
+<h1 class="slogan">Portal do Mosca</h1>
 
 Olá, eu sou Filipe! Sou médico,  atualmente realizando a residência (especialização) de clínica médica. Esse é meu espaço na internet para compartilhar meus hobbies e escrever sobre a medicina.
 
@@ -16,7 +16,7 @@ Olá, eu sou Filipe! Sou médico,  atualmente realizando a residência (especial
 - 🔤 [Criador de acrônimos](https://acronimos.mosca.me) para mnemônicos
 - Aprendendo a digitar mais rápido: [TypingClub](https://www.edclub.com/sportal/program-21.game)
 
-## Todas as postagens
+## Últimas
 
 <ul class="posts">
   {% for post in site.posts %}
