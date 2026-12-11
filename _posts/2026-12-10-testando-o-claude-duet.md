@@ -3,7 +3,7 @@ title: Automatizando tarefas com o Claude
 date: 2026-12-10
 tags:
   - IA
-  - Estudo
+  - Estudos
 published: true
 ---
 
