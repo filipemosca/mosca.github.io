@@ -17,7 +17,7 @@ Olá, eu sou Filipe! Sou médico,  atualmente realizando a residência (especial
 - 🔤 [Criador de acrônimos](https://acronimos.mosca.me) para mnemônicos
 - Aprendendo a digitar mais rápido: [TypingClub](https://www.edclub.com/sportal/program-21.game)
 
-## Últimas
+## Últimas mudanças
 
 <ul class="posts">
   {% for post in site.posts %}
