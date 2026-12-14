@@ -1,5 +1,5 @@
 ---
-title: 'No hobbie vindo aí: jardinagem'
+title: 'Novo hobbie vindo aí: jardinagem'
 date: 2026-12-14
 tags:
   - jardinagem
