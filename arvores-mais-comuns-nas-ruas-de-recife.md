@@ -25,6 +25,12 @@ Encontrei um documento de um estudo universitário, um documento de conclusão d
 4. Sapoti-do-mangue (Manilkara bojeri): 14. Tenho dúvida sobre a natividade.
 5. Algodão-da-praia (Hibiscus pernambucensis): 2. Nativa, de restinga e manguezal.
 
+## Árvores do Brasil
+
+Além de Recife, um catálogo com as árvores do Brasil pode ser acessado pelo [Flora e Funga do Brasil](https://floradobrasil.jbrj.gov.br/).\[^Flora_e_Funga]
+
 ## Rerefências
 
 [ˆSilva]: Silva, M. R. M. Acompanhamento das atividades relacionadas à arborização da cidade do Recife e levantamento preliminar das espécies encontradas na orla de Boa Viagem – Recife, PE. Relatório de estágio (ESO), Agronomia, UFRPE, 2025.
+
+\[^Flora_e_Funga\]: FLORA E FUNGA DO BRASIL. **Jardim Botânico do Rio de Janeiro**. Disponível em: [https://floradobrasil.jbrj.gov.br](https://floradobrasil.jbrj.gov.br). Acesso em: 16 dez. 2026.
