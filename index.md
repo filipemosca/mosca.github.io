@@ -11,6 +11,7 @@ published: true
 Olá, eu sou Filipe! Sou médico,  atualmente realizando a residência (especialização) de clínica médica. Esse é meu espaço na internet para compartilhar meus hobbies e escrever sobre a medicina.
 
 - [Guia de Jardinagem (em progresso)](/jardinagem)
+- [Árvores de Recife](arvores-de-recife)
 - [Jogos de tabuleiro](/boardgames/jogos-tabuleiro)
 - [Jogos de baralho](/boardgames/baralho)
 - 🔣 [Símbolos](/simbolos) para copiar
